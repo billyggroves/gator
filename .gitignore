@@ -1,0 +1,20 @@
+# binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# go build output
+bin/
+dist/
+
+# Go workspace
+go.work
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
