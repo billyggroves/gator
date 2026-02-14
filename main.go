@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"os"
 
-	"gator/internal/config"
-	"gator/internal/database"
+	"github.com/billyggroves/gator/internal/config"
+	"github.com/billyggroves/gator/internal/database"
 
 	_ "github.com/lib/pq"
 )

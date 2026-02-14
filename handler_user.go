@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	"gator/internal/database"
+	"github.com/billyggroves/gator/internal/database"
 
 	"github.com/google/uuid"
 )

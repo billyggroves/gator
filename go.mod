@@ -1,4 +1,4 @@
-module gator
+module github.com/billyggroves/gator
 
 go 1.25.5
 

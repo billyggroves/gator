@@ -6,8 +6,9 @@ import (
 	"strings"
 	"time"
 
-	"gator/internal/database"
-	"gator/internal/rss"
+	"github.com/billyggroves/gator/internal/rss"
+
+	"github.com/billyggroves/gator/internal/database"
 
 	"github.com/google/uuid"
 )
